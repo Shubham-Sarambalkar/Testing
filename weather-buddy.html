@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid teal;
+    width:100%;
+    height:100vh;
+}
+
+.wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid yellow;
+    width:80%;
+    height:100%;
+}
+
+.heading{
+    font: 800;
+    font-size: 60px;
+    color: turquoise;
+    font-style: italic;
+}
+
+.card{
+    background-color: teal;
+    padding: 20px;
+}
+
+.card input{
+    padding: 7px;
+    border-radius: 7ps;
+}
+
+.card button{
+    padding: 5px;
+    border-radius: 7px;
+    background-color: aquamarine;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+}
+
+.output{
+    padding: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    color: teal;
+}
+
+
+
+</style>
+<body>
+    <div class=" container ">
+    <div class = "wrapper">
+        <h1 class ="heading">Weather Buddy</h1>
+        <div class="card">
+        <input id="weather" type = "text" placeholder="enter weather">
+        <button class="button">What to carry</button>
+        </div>
+    <span class = "output">Output</span>
+    </div>
+</div>
+</body>
+
+<script>
+    let weather = document.getElementById("weather")
+    let button = document.querySelector("button")
+    let output = document.querySelector("output")
+
+    button.addEventListener("mouseover", ( )=>{
+       if (weather.value === "sunny"){
+        console.log("Take your SunGlasses")
+    }
+     else if (weather.value === "rainy") {
+        output. textContent = "take ur umbrella"}
+    else
+    {
+        console.log("invalid!")
+    }
+})
+</script>
+</html>
